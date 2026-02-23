@@ -1,0 +1,127 @@
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#f5c6b3,#eaa18a);
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+h1{
+    margin-bottom:40px;
+}
+
+.escena{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+
+.capibara{
+    position:relative;
+    width:340px;
+    height:250px;
+    background:radial-gradient(circle at 30% 30%, #c28a55, #8b5a2b);
+    border-radius:55% 55% 45% 45%;
+    box-shadow:0 25px 40px rgba(0,0,0,0.3);
+}
+
+.ojo{
+    position:absolute;
+    width:26px;
+    height:26px;
+    background:black;
+    border-radius:50%;
+    top:75px;
+}
+
+.izquierdo{ left:95px; }
+.derecho{ right:95px; }
+
+.ojo::after{
+    content:"";
+    position:absolute;
+    width:8px;
+    height:8px;
+    background:white;
+    border-radius:50%;
+    top:4px;
+    left:4px;
+}
+
+.ceja{
+    position:absolute;
+    width:70px;
+    height:20px;
+    background:#2d1609;
+    top:50px;
+    border-radius:50px;
+}
+
+.ceja.izq{
+    left:75px;
+    transform:rotate(15deg);
+}
+
+.ceja.der{
+    right:75px;
+    transform:rotate(-15deg);
+}
+
+.nariz{
+    position:absolute;
+    width:60px;
+    height:38px;
+    background:radial-gradient(circle at 50% 40%, #5a3a1c, #3d2410);
+    border-radius:50%;
+    top:115px;
+    left:50%;
+    transform:translateX(-50%);
+}
+
+
+.bigote{
+    position:absolute;
+    width:200px;
+    height:200px;
+    top:140px;
+    left:50%;
+    transform:translateX(-50%);
+}
+
+
+.bigote::before{
+    content:"";
+    position:absolute;
+    left:100;
+    width:100px;
+    height:70px;
+    background:linear-gradient(to bottom,#4b2a15,#2d1609);
+    border-radius:100px 20px 120px 40px;
+    transform:rotate(15deg);
+    box-shadow:0 8px 15px rgba(0,0,0,0.4);
+}
+
+
+.bigote::after{
+    content:"";
+    position:absolute;
+    right:0;
+    width:100px;
+    height:70px;
+    background:linear-gradient(to bottom,#4b2a15,#2d1609);
+    border-radius:20px 100px 40px 120px;
+    transform:rotate(-15deg);
+    box-shadow:0 8px 15px rgba(0,0,0,0.4);
+}
+
+
+.sombra{
+    width:220px;
+    height:40px;
+    margin-top:20px;
+    background:radial-gradient(circle,#00000055,transparent);
+    border-radius:50%;
+}
